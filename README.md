@@ -15,3 +15,4 @@ Standalone FiveM resource written in Lua that sends real-time server events to a
 
 ## Security Note
 Never commit `config.lua` containing your live webhook URL to a public repository. It is already excluded via `.gitignore`.
+THIS IS NOT A PUBLIC CONCERN, ONLY FOR FiveM DEVELOPERS
